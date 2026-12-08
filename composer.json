@@ -1,0 +1,17 @@
+{
+    "name": "bros-systeemdenker/bros-octopus-woocommerce-free",
+    "description": "B.R.O.S. Webshop Connector for Octopus",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=7.4"
+    },
+    "config": {
+        "autoloader-suffix": "BrosOctopusFree"
+    },
+    "autoload": {
+        "psr-4": {
+            "Bros\\OctopusWooFree\\": "src/"
+        }
+    }
+}

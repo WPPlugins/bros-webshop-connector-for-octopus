@@ -1,0 +1,26 @@
+:root {
+	/*
+	 * B.R.O.S. design tokens.
+	 * Exacte merkkleuren worden centraal ingevuld zodra de officiële brand-assets
+	 * beschikbaar zijn. V0.1 gebruikt bewust neutrale WordPress-adminwaarden.
+	 */
+	--bros-brand-primary: #2f7095;
+	--bros-brand-primary-hover: #255b79;
+	--bros-brand-accent: #174b6b;
+	--bros-surface: #ffffff;
+	--bros-surface-soft: #f2f7fa;
+	--bros-border: #a9c2d2;
+	--bros-text: #1d2327;
+	--bros-text-muted: #646970;
+	--bros-success: #15863b;
+	--bros-warning: #a56b00;
+	--bros-error: #b42318;
+	--bros-radius: 12px;
+	--bros-shadow: 0 2px 5px rgba(25, 65, 91, 0.08);
+	--bros-space-1: 4px;
+	--bros-space-2: 8px;
+	--bros-space-3: 12px;
+	--bros-space-4: 16px;
+	--bros-space-5: 24px;
+	--bros-space-6: 32px;
+}

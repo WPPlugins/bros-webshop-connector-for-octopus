@@ -1,0 +1,30 @@
+/* v0.5.3 - presentation only; fiscal calculation remains in WooCommerce. */
+.woocommerce #billing_vat_number_field .description,
+.woocommerce-page #billing_vat_number_field .description,
+.woocommerce [id*="vat_number"][id$="_field"] .description,
+.woocommerce [id*="vat-number"][id$="_field"] .description,
+.woocommerce-page [id*="vat_number"][id$="_field"] .description,
+.woocommerce-page [id*="vat-number"][id$="_field"] .description {
+	position: static !important;
+	display: block !important;
+	visibility: visible !important;
+	width: auto !important;
+	max-width: none !important;
+	margin: 7px 0 0 !important;
+	padding: 0 !important;
+	background: transparent !important;
+	border: 0 !important;
+	box-shadow: none !important;
+	color: #646970 !important;
+	font-size: 12px !important;
+	line-height: 1.45 !important;
+	white-space: normal !important;
+}
+.woocommerce #billing_vat_number_field .description::before,
+.woocommerce-page #billing_vat_number_field .description::before,
+.woocommerce [id*="vat_number"][id$="_field"] .description::before,
+.woocommerce [id*="vat-number"][id$="_field"] .description::before,
+.woocommerce-page [id*="vat_number"][id$="_field"] .description::before,
+.woocommerce-page [id*="vat-number"][id$="_field"] .description::before {
+	display: none !important;
+}
